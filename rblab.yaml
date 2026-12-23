@@ -1,0 +1,18 @@
+# Cadastro na plataforma RbLab. Ligações e tags aparecem em https://lab.rodolfodebonis.com.br
+version: 1
+system:
+  name: spooliq
+  title: SpoolIQ
+  description: Preço de impressões 3D.
+components:
+  - name: spooliq-web
+    title: SpoolIQ Web
+    description: App web.
+    type: website
+    role: site
+    namespace: spooliq-web
+    tags: [typescript, nextjs, react, tailwind]
+    uses: [spooliq-api, cdn]
+    links:
+      - title: App
+        url: https://spooliq.com
