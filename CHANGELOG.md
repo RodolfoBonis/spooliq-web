@@ -5,6 +5,13 @@ All notable changes to Spooliq Web will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v1.8.3] - 2026-12-26
+
+- chore: bump version to 1.8.3 (1d53e4d)
+- ci: push images to AWS without stored keys (#70) (14a6d24)
+- docs(rblab): register in the platform catalog [skip ci] (882f3ec)
+
+
 ## [v1.4.0] - 2026-10-06
 
 - chore: bump version to 1.4.0 (d6e0c53)
